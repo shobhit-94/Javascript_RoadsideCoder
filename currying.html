@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Currying</title>
+</head>
+
+<body>
+    <div>
+        <div>
+            hellsso ji ss ssss
+        </div>
+        <div id="heading">Hello youtube</div>
+        <!-- <script src="../currying_in_javascripy.js"></script> -->
+        <script>
+        function updateElementText(id) {
+            return function(content) {
+                document.querySelector(`#${id}`).
+                textContent = content
+            }
+        }
+        const UpdateHeader = updateElementText('heading')
+        UpdateHeader("hello road side coder,How are you")
+        UpdateHeader("hello road side  ke johai")
+            // Q-4 What is JSON.stringfy and JSON.parse?
+            
+            
+        const user = {
+            name: "piyush",
+            age: 24
+        }
+        // console.log(user)
+        const strobj = JSON.stringify(user)
+        console.log(strobj)
+        console.log(strobj.name); //Now the object is converted into string so there is no key-value pair 
+        //so we can't access it by key,for this we need to convert back it to object
+        localStorage.setItem("test", strobj);
+        console.log(JSON.parse(strobj))
+        </script>
+</body>
+
+</html>

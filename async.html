@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async</title>
+</head>
+<body style="background-color: #212121;color:#fff">
+    <button id="stop">Stop</button>
+    <h1>chai aur code</h1>
+    <button id="stop_print">stop printing</button>
+<script>
+   
+   const sayhitesh=()=>{
+        console.log("hitesh")
+    }
+    const sayme=setTimeout(sayhitesh,2000)
+   
+    const changeh1=()=>{
+        const h1=document.querySelector('h1')
+     h1.textContent="best javascript course"
+    }
+    const change=setTimeout(changeh1,2000)
+
+// clearInterval refernece leta hai
+//refernce setInterval() ka use rokne ke liye
+ const stops=document.querySelector('#stop')
+ stops.addEventListener('click',function(e){
+    clearTimeout(change)
+    console.log("STOP")
+ }) 
+
+//   setInterval(() => {
+//     console.log("hitesh",Date.now())
+//   }, 1000);
+
+ set=function(str){
+    console.log(str,Date.now())
+ }
+const clearit=setInterval(set,1000,"hi hitesh")
+// clearInterval(set)
+
+
+//ek button banao jo printing ko stop ker de
+document.querySelector('#stop_print').
+addEventListener('click',function(e){
+clearInterval(clearit)
+})
+
+</script>
+</body>
+
+</html>

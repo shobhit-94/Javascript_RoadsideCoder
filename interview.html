@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview prepartion</title>
+</head>
+<style>
+    .products {
+  display: grid;
+  grid-template-columns: repeat(3, 0.1fr); /* 3 equal columns */
+  grid-template-rows: repeat(2, 100px);  /* 2 equal rows (150px tall) */
+  gap: 10px; /* space between items */
+}
+.products span {
+  background: lightblue;
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* font-weight: bold; */
+}
+
+.model{
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    /* background-color: yellow; */
+}
+.model-container{
+    display: none;
+    /* background-color: red; */
+    color: black;
+    border: 2px solid black;
+}
+</style>
+<body>
+<h1>Interview prepartion with Roadside ssders</h1>
+<!-- <input type="text" id="searchInput" 
+placeholder="type here">
+<button id="clickhere" type="submit">Click here</button>
+<p id="btn">Button pressed : <span>0</span> times</p>
+<p id="btn1">Triggered : <span></span> times</p> -->
+
+<button class="increment_btn" type="submit">clickhere</button>
+<p>Button Pressed <span class="increment_Pressed">0</span>Times</p>
+<p>Triggered <span class="increment_count">0</span>Times</p>
+
+
+<div style="border: 2px solid black;width: 500px;">
+    DIV
+    <form action="" style="border:2px solid black;width: 400px; ;display:block">
+        FORM
+        <button class="btn1" style="border:2px solid black;width: 100px;height: 100px;display: block;">BUTTON</button>
+    </form>
+</div>
+
+
+ <div class="products">
+    <span class="mobile"><b>mobile</b></span>
+    <span class="Headphones">Headphones</span>
+    <span class="laptop">laptop</span>
+    <span class="speaker">speaker</span>
+    <span class="USB_Dock">USB Dock</span>
+    <span class="Tripod">Tripod</span>
+ </div>
+
+
+
+ <div class="model">
+    <button class="model-btn">Click here</button>
+    <div class="model-container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate cum rem rerum!</p>
+    </div> 
+</div>
+</body>
+<!-- <script src="./call_bind_apply.js"></script> -->
+<!-- <script src="./promises.js"></script> -->
+<script src="./debouncing.js"></script>
+<script src="./Event_Propogation.js"></script>
+
+</html>
